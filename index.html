@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Achyut & Manali - Wedding Invitation</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="heart-loader"></div>
+    </div>
+    
+    <!-- Envelope Animation (hidden by default) -->
+    <div id="envelopeAnimation" style="display: none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: #fff; z-index: 9999; justify-content: center; align-items: center; flex-direction: column;">
+        <div class="envelope-loader">
+            <div class="letter">
+                <div class="letter-content"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="header-content">
+            <h1>Achyut <span class="ampersand">&</span> Manali</h1>
+            <p class="date">May 8, 2026</p>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="invitation-card">
+                <div class="card-front">
+                    <h2>You're Invited</h2>
+                    <div class="hearts">
+                        <i class="fas fa-heart"></i>
+                        <i class="fas fa-heart"></i>
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <p>Join Achyut and Manali as they celebrate the beginning of their journey together</p>
+                </div>
+                <div class="card-back">
+                    <h2>Together with our families</h2>
+                    <p>Smt. Ashwini & Shri Aravind Pujar</p>
+                    <p class="request">Request the honor of your presence</p>
+                    <p>at the marriage of their children</p>
+                    <h3>Achyut Pujar</h3>
+                    <p>to</p>
+                    <h3>Manali Hiremath</h3>
+                    <div class="wedding-details">
+                        <div class="detail">
+                            <i class="fas fa-calendar-alt"></i>
+                            <p>Friday, May 8, 2026</p>
+                            <p>12:24 PM</p>
+                        </div>
+                        <div class="detail">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <p>M G Hiremath (Rapati) Kalyanmantap</p>
+                            <p>Haliyal Rd, near K C Park, Dharwad, Karnataka 580008</p>
+                            <p><a href="https://maps.app.goo.gl/GrdDHcwYVHcvhkjk8" target="_blank" style="color: #e91e63; text-decoration: underline;">View on Google Maps</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Countdown Section -->
+    <section class="countdown-section">
+        <div class="container">
+            <h2>Counting Down to Our Big Day</h2>
+            <div class="countdown">
+                <div class="countdown-item">
+                    <span id="days">00</span>
+                    <p>Days</p>
+                </div>
+                <div class="countdown-item">
+                    <span id="hours">00</span>
+                    <p>Hours</p>
+                </div>
+                <div class="countdown-item">
+                    <span id="minutes">00</span>
+                    <p>Minutes</p>
+                </div>
+                <div class="countdown-item">
+                    <span id="seconds">00</span>
+                    <p>Seconds</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section">
+        <div class="container">
+            <h2>Our Journey</h2>
+            <div class="gallery">
+                <div class="gallery-item active">
+                    <img src="https://images.unsplash.com/photo-1519741497615-58081f423a3c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400&q=80" alt="Engagement">
+                    <div class="overlay">
+                        <h3>Engagement Day</h3>
+                        <p>December 15, 2024</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1511795409834-ef04bbd61622?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400&q=80" alt="Pre-Wedding">
+                    <div class="overlay">
+                        <h3>Pre-Wedding Shoot</h3>
+                        <p>February 20, 2025</p>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1511479801041-7f6f0f6d1d48?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&h=400&q=80" alt="Proposal">
+                    <div class="overlay">
+                        <h3>The Proposal</h3>
+                        <p>October 5, 2023</p>
+                    </div>
+                </div>
+            </div>
+            <div class="gallery-nav">
+                <button id="prevBtn"><i class="fas fa-chevron-left"></i></button>
+                <button id="nextBtn"><i class="fas fa-chevron-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>Made with <i class="fas fa-heart"></i> for Achyut & Manali</p>
+            <p class="hashtag">#AchyutWedsManali</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
